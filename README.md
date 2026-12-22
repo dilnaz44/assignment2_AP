@@ -277,6 +277,7 @@ Unlike the other logical operations, the NOT instruction does not modify process
 ### 5. Bitwise Results
 
 | Operation | Operand A | Operand B | Result |
+| --- | --- | --- | --- | 
 |AND        | 0x3C      | 0x0F      | 0x0C |
 |OR         | 0x3C      | 0x0F      | 0x3F |
 |XOR        | 0x3C      | 0x0F      | 0x33 |
