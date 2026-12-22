@@ -222,12 +222,12 @@ The AND operation returns 1 only when both corresponding bits are 1.
 mov al, [bit_a]
 and al, [bit_b]
 Binary calculation:
-
+```
   00111100
   00001111
   --------
   00001100
-
+```
 Result: 0x0C.
 ### 2. OR Operation
 The OR operation returns 1 when at least one of the corresponding bits is 1.
@@ -235,11 +235,11 @@ The OR operation returns 1 when at least one of the corresponding bits is 1.
 mov al, [bit_a]
 or al, [bit_b]
 Binary calculation:
-
+```
   00111100
   00001111
   --------
-  00111111
+  00111111 ```
 Result: 0x3F.
 
 ### 3. XOR Operation
@@ -248,11 +248,12 @@ mov al, [bit_a]
 xor al, [bit_b]
 
 Binary calculation:
-
+`
   00111100
   00001111
   --------
   00110011
+  ```
 Result: 0x33.
 
 ### 4. NOT Operation
@@ -261,7 +262,7 @@ mov al, [bit_a]
 not al
 
 Binary calculation:
-
+```
   00111100
   --------
   11000011
