@@ -147,11 +147,11 @@ Offset 32 – fifth element (50)
 The program stores the retrieved values in separate memory variables.
 
  direct_res    | 10  
- indirect_res  | 10 
- indexed_res   | 30 
- second_elmt   | 20 
- third_elmt    | 30 
- fifth_elmt    | 50 
+  indirect_res  | 10 
+  indexed_res   | 30 
+   second_elmt   | 20 
+  third_elmt    | 30 
+  fifth_elmt    | 50 
 
 ### 8. Screenshots
 The screenshots demonstrate memory access
@@ -239,7 +239,8 @@ Binary calculation:
   00111100
   00001111
   --------
-  00111111 ```
+  00111111 
+ ```
 Result: 0x3F.
 
 ### 3. XOR Operation
@@ -248,7 +249,7 @@ mov al, [bit_a]
 xor al, [bit_b]
 
 Binary calculation:
-`
+```
   00111100
   00001111
   --------
@@ -266,6 +267,7 @@ Binary calculation:
   00111100
   --------
   11000011
+  ```
 Result: 0xC3.
 
 Unlike the other logical operations, the NOT instruction does not modify processor flags.
