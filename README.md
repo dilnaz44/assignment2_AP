@@ -60,8 +60,10 @@ ES - Extra Segment register
 General-purpose registers are mainly used for calculations and temporary data storage, while special-purpose registers control program execution and processor operations.
 ### 4. Screenshots
 The screenshots below demonstrate general-purpose register values and changes in RAX during program execution.
+![RAX loaded](docs/screenshots/01_rax_loaded.png)
+![RAX after AL](docs/screenshots/02_rax_after_al.png)
+![RAX after EAX](docs/screenshots/04_rax_after_eax.png)
 
-[Insert register screenshots here]
 
 ## C. Addressing Modes
 
@@ -155,7 +157,7 @@ The program stores the retrieved values in separate memory variables.
 
 ### 8. Screenshots
 The screenshots demonstrate memory access
-[Insert addressing and memory screenshots here]
+![Memory and addressing](docs/screenshots/memory_Array_Addressing_Modes.png)
 
 ## D. Processor Flags
 Processor flags are special indicators stored in the RFLAGS register. They show information about the results of arithmetic operations.
@@ -205,7 +207,9 @@ Therefore, OF = 1 because the signed result exceeds the allowed range.
 ### 6. Screenshots
 Screenshots of RFLAGS
 
-[Insert processor flag screenshots here]
+![Zero Flag ZF](docs/screenshots/05_flag_zf.png)
+![Carry and Sign Flags CF SF](docs/screenshots/06_flags_cf_sf.png)
+![Sign and Overflow Flags SF OF](docs/screenshots/07_flags_sf_of.png)
 
 ## E. Bitwise Operations
 Bitwise operations are used to manipulate individual bits of binary numbers.
@@ -286,7 +290,10 @@ Unlike the other logical operations, the NOT instruction does not modify process
 
 The screenshots show the resulting values of the bitwise operations stored in memory.
 
-[Insert bitwise operation screenshots here]
+![AND result](docs/screenshots/08_bitwise_and.png)
+![OR result](docs/screenshots/09_bitwise_or.png)
+![XOR result](docs/screenshots/10_bitwise_xor.png)
+![NOT result](docs/screenshots/11_bitwise_not.png)
 
 ## F. Instructions to Compile and Run
 ### Requirements
@@ -304,3 +311,6 @@ The screenshots show the resulting values of the bitwise operations stored in me
 8. Use the debugger to inspect registers, memory locations, and processor flags.
 
 **Source file:** `src/register_analyzer.asm`
+
+### G. Reflection
+In this assignment, I learned that writing to AL/AX keeps the upper bits of RAX, while writing to EAX clears them. Addressing modes like LEA and base/displacement make it easy to read arrays and save results to memory. Processor flags (ZF, CF, SF, OF) show zero results, borrows, negative numbers and overflows needed for control flow. Bitwise operations (AND, OR, XOR, NOT) are useful for masking, setting, and flipping specific bits. The main challenge was stepping through SASM at the exact right line to capture the updated values and flags, plus organizing the screenshots on GitHub.
