@@ -197,6 +197,7 @@ Therefore, OF = 1 because the signed result exceeds the allowed range.
 ### 5. Flag Analysis
 
 | Operation       | Result | ZF | CF | SF | OF |
+| --- | --- | --- | --- | --- | --- |
 | 25 - 25         | 0      | 1  | 0  | 0  | 0 |
 | 3 - 5 (16-bit)  | 0xFFFE | 0  | 1  | 1  | 0 |
 | 127 + 1 (8-bit) | 0x80   | 0  | 0  | 1  | 1 |
@@ -213,6 +214,7 @@ bit_a = 0x3C
 bit_b = 0x0F
 
 |Variable | Hexadecimal | Binary |
+| --- | --- | --- | 
  |bit_a   | 0x3C        | 00111100 |
  |bit_b   | 0x0F        | 00001111 |
 
