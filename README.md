@@ -313,4 +313,5 @@ The screenshots show the resulting values of the bitwise operations stored in me
 **Source file:** `src/register_analyzer.asm`
 
 ### G. Reflection
-In this assignment, I learned that writing to AL/AX keeps the upper bits of RAX, while writing to EAX clears them. Addressing modes like LEA and base/displacement make it easy to read arrays and save results to memory. Processor flags (ZF, CF, SF, OF) show zero results, borrows, negative numbers and overflows needed for control flow. Bitwise operations (AND, OR, XOR, NOT) are useful for masking, setting, and flipping specific bits. The main challenge was stepping through SASM at the exact right line to capture the updated values and flags, plus organizing the screenshots on GitHub.
+During this assignment, I learned more about the organization of x86-64 processor registers and how different register sizes are connected. I understood how changing AL, AX, or EAX affects the value stored in RAX. Working with processor flags helped me understand how the CPU identifies zero results, unsigned carry, negative results, and signed overflow
+One of the main challenges was understanding how memory addresses are calculated when accessing array elements and how to correctly interpret processor flags after arithmetic operations
