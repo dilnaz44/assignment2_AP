@@ -157,8 +157,7 @@ The program stores the retrieved values in separate memory variables.
 
 ### 8. Screenshots
 The screenshots demonstrate memory access
-![Memory and addressing](docs/screenshots/memory_Array_Addressing_Modes.png)
-
+![Memory and addressing](docs/screenshots/memory_Array_Addressing%20Modes.png)
 ## D. Processor Flags
 Processor flags are special indicators stored in the RFLAGS register. They show information about the results of arithmetic operations.
 This assignment focuses on four flags: Zero Flag (ZF), Carry Flag (CF), Sign Flag (SF) and Overflow Flag (OF).
