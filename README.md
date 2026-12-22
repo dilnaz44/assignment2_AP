@@ -196,10 +196,10 @@ Therefore, OF = 1 because the signed result exceeds the allowed range.
 
 ### 5. Flag Analysis
 
- Operation       | Result | ZF | CF | SF | OF 
- 25 - 25         | 0      | 1  | 0  | 0  | 0 |
- 3 - 5 (16-bit)  | 0xFFFE | 0  | 1  | 1  | 0 |
- 127 + 1 (8-bit) | 0x80   | 0  | 0  | 1  | 1 |
+| Operation       | Result | ZF | CF | SF | OF |
+| 25 - 25         | 0      | 1  | 0  | 0  | 0 |
+| 3 - 5 (16-bit)  | 0xFFFE | 0  | 1  | 1  | 0 |
+| 127 + 1 (8-bit) | 0x80   | 0  | 0  | 1  | 1 |
 
 ### 6. Screenshots
 Screenshots of RFLAGS
@@ -212,9 +212,9 @@ In this assignment, I used two variables:
 bit_a = 0x3C
 bit_b = 0x0F
 
-Variable | Hexadecimal | Binary 
- bit_a   | 0x3C        | 00111100 |
- bit_b   | 0x0F        | 00001111 |
+|Variable | Hexadecimal | Binary |
+ |bit_a   | 0x3C        | 00111100 |
+ |bit_b   | 0x0F        | 00001111 |
 
 ### 1. AND Operation
 The AND operation returns 1 only when both corresponding bits are 1.
@@ -274,11 +274,11 @@ Unlike the other logical operations, the NOT instruction does not modify process
 
 ### 5. Bitwise Results
 
- Operation | Operand A | Operand B | Result 
-AND        | 0x3C      | 0x0F      | 0x0C |
-OR         | 0x3C      | 0x0F      | 0x3F |
-XOR        | 0x3C      | 0x0F      | 0x33 |
-NOT        | 0x3C      | —         | 0xC3 |
+| Operation | Operand A | Operand B | Result |
+|AND        | 0x3C      | 0x0F      | 0x0C |
+|OR         | 0x3C      | 0x0F      | 0x3F |
+|XOR        | 0x3C      | 0x0F      | 0x33 |
+|NOT        | 0x3C      | —         | 0xC3 |
 ### 6. Screenshots
 
 The screenshots show the resulting values of the bitwise operations stored in memory.
